@@ -1,0 +1,437 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>EduAuto</title>
+
+    <!-- Bootstrap 5 -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- 1. NAVBAR / NAVIGASI -->
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top shadow-sm py-3">
+      <div class="container">
+        <a class="navbar-brand fs-4" href="#">
+          <i class="bi bi-gear-wide-connected brand-accent me-2"></i>Edu<span
+            class="brand-accent"
+            >Auto</span
+          >
+        </a>
+        <button
+          class="navbar-toggler border-0"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto gap-2">
+            <li class="nav-item">
+              <a class="nav-link" href="#materi"
+                ><i class="bi bi-book me-1"></i> Materi</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#multimedia"
+                ><i class="bi bi-play-circle me-1"></i> Media</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#perawatan"
+                ><i class="bi bi-tools me-1"></i> Jadwal</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#kuis"
+                ><i class="bi bi-patch-question me-1"></i> Kuis</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#kontak"
+                ><i class="bi bi-envelope me-1"></i> Kontak</a
+              >
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- HERO / BANNER UTAMA -->
+    <header class="hero-section text-white text-center mb-5">
+      <div class="container position-relative" style="z-index: 1">
+        <span
+          class="badge bg-warning text-dark px-3 py-2 rounded-pill fw-bold mb-3"
+        >
+          <i class="bi bi-lightning-charge-fill me-1"></i> Platform Pembelajaran
+          Otomotif
+        </span>
+        <h1 class="display-4 fw-extrabold mb-3">
+          Kuasai Dasar Otomotif Modern
+        </h1>
+        <p class="lead text-light opacity-75 max-w-2xl mx-auto">
+          Panduan interaktif dan praktis untuk memahami mekanisme mesin serta
+          perawatan kendaraan secara mandiri.
+        </p>
+      </div>
+    </header>
+
+    <main class="container">
+      <!-- SECTION MATERI -->
+      <section id="materi" class="mb-5">
+        <div class="custom-card p-4 p-md-5">
+          <h2 class="section-title text-dark">Prinsip Kerja Mesin 4-Tak</h2>
+          <p class="fs-5 text-secondary leading-relaxed">
+            Mesin 4-tak (empat langkah) adalah mesin pembakaran dalam yang
+            mengalami <b>empat proses piston</b> untuk menghasilkan satu kali
+            tenaga putar. Empat langkah tersebut yaitu: <i>Langkah Hisap</i>,
+            <i>Langkah Kompresi</i>, <i>Langkah Usaha</i>, dan
+            <i>Langkah Buang</i>.
+          </p>
+
+          <div class="row mt-4 g-4">
+            <div class="col-md-6">
+              <div class="p-4 bg-light rounded-4 h-100 border">
+                <h3 class="h5 text-dark fw-bold mb-3">
+                  <i class="bi bi-cpu brand-accent me-2"></i>Komponen Utama:
+                </h3>
+                <ul class="list-unstyled d-flex flex-column gap-2 mb-0">
+                  <li>
+                    <i class="bi bi-check-circle-fill text-warning me-2"></i
+                    ><strong>Piston:</strong> Mengubah tekanan pembakaran
+                    menjadi gaya mekanis.
+                  </li>
+                  <li>
+                    <i class="bi bi-check-circle-fill text-warning me-2"></i
+                    ><strong>Busi:</strong> Mempercikkan bunga api pembakaran.
+                  </li>
+                  <li>
+                    <i class="bi bi-check-circle-fill text-warning me-2"></i
+                    ><strong>Noken As:</strong> Membuka & menutup katup secara
+                    presisi.
+                  </li>
+                </ul>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="p-4 bg-light rounded-4 h-100 border">
+                <h3 class="h5 text-dark fw-bold mb-3">
+                  <i class="bi bi-list-check brand-accent me-2"></i>Langkah Cek
+                  Oli Mandiri:
+                </h3>
+                <ol class="ps-3 d-flex flex-column gap-2 mb-0 text-secondary">
+                  <li>Parkirkan kendaraan di tempat rata.</li>
+                  <li>Cabut dipstick dan usap bersih dengan kain.</li>
+                  <li>
+                    Masukkan kembali dipstick, lalu cabut untuk melihat level.
+                  </li>
+                  <li>
+                    Pastikan batas oli di antara <b>MIN</b> dan <b>MAX</b>.
+                  </li>
+                </ol>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION MULTIMEDIA -->
+      <section id="multimedia" class="mb-5">
+        <h2 class="section-title text-dark">Media Pembelajaran Interaktif</h2>
+
+        <div class="row g-4 mt-1">
+          <!-- Gambar (Bisa pakai file di folder assets/ gambar_mesin.jpg) -->
+          <div class="col-md-4">
+            <div class="custom-card h-100 p-3">
+              <img
+                src="assets/4_tak.webp"
+                class="img-fluid mb-3"
+                alt="Diagram Mesin"
+              />
+              <h3 class="h5 fw-bold">Komponen Mesin</h3>
+              <p class="text-muted small mb-0">
+                Visualisasi struktur dan bagian dalam blok mesin kendaraan.
+              </p>
+            </div>
+          </div>
+
+          <!-- Audio (Bisa pakai file di folder assets/ suara_mesin.mp3) -->
+          <div class="col-md-4">
+            <div
+              class="custom-card h-100 p-3 d-flex flex-column justify-content-between"
+            >
+              <div>
+                <div class="d-flex align-items-center mb-3">
+                  <i class="bi bi-volume-up-fill fs-2 brand-accent me-3"></i>
+                  <div>
+                    <h3 class="h5 fw-bold mb-0">Audio Diagnosa</h3>
+                    <small class="text-muted">Deteksi Suara Mesin Normal</small>
+                  </div>
+                </div>
+                <p class="text-muted small">
+                  Dengarkan ritme suara mesin halus tanpa gesekan abnormal.
+                </p>
+              </div>
+              <audio controls class="w-100 mt-3">
+                <!-- Masukkan file audio kamu ke folder assets/ -->
+                <source src="assets/suara_mesin_4Tak.mp3" type="audio/mpeg" />
+                Browser tidak mendukung audio.
+              </audio>
+            </div>
+          </div>
+
+          <!-- Video -->
+          <div class="col-md-4">
+            <div class="custom-card h-100 p-3">
+              <div class="ratio ratio-16x9 mb-3">
+                <iframe
+                  src="https://www.youtube.com/embed/osXWKXEUApw"
+                  title="Video Edukasi"
+                  allowfullscreen
+                ></iframe>
+              </div>
+              <h3 class="h5 fw-bold">Simulasi 3D Mesin</h3>
+              <p class="text-muted small mb-0">
+                Video pergerakan piston dan siklus 4-tak saat bekerja.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION TABEL -->
+      <section id="perawatan" class="mb-5">
+        <div class="custom-card p-4 p-md-5">
+          <h2 class="section-title text-dark">Jadwal Perawatan Berkala</h2>
+          <div class="table-responsive mt-3">
+            <table class="table table-hover align-middle border-0">
+              <thead class="table-dark">
+                <tr>
+                  <th class="py-3">No</th>
+                  <th class="py-3">Komponen</th>
+                  <th class="py-3">Jarak Tempuh (KM)</th>
+                  <th class="py-3">Tindakan Rekomendasi</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="fw-bold">1</td>
+                  <td>Oli Mesin</td>
+                  <td>2.000 - 4.000 KM</td>
+                  <td>
+                    <span
+                      class="badge bg-danger-subtle text-danger border border-danger-subtle badge-custom"
+                      ><i class="bi bi-arrow-repeat me-1"></i>Ganti Baru</span
+                    >
+                  </td>
+                </tr>
+                <tr>
+                  <td class="fw-bold">2</td>
+                  <td>Busi Utam</td>
+                  <td>8.000 KM</td>
+                  <td>
+                    <span
+                      class="badge bg-warning-subtle text-warning-emphasis border border-warning-subtle badge-custom"
+                      ><i class="bi bi-wrench me-1"></i>Bersihkan / Ganti</span
+                    >
+                  </td>
+                </tr>
+                <tr>
+                  <td class="fw-bold">3</td>
+                  <td>Filter Udara</td>
+                  <td>10.000 KM</td>
+                  <td>
+                    <span
+                      class="badge bg-danger-subtle text-danger border border-danger-subtle badge-custom"
+                      ><i class="bi bi-arrow-repeat me-1"></i>Ganti Baru</span
+                    >
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION KUIS INTERAKTIF -->
+      <section id="kuis" class="mb-5">
+        <div class="custom-card p-4 p-md-5">
+          <h2 class="section-title text-dark">Kuis Mini Pemahaman</h2>
+          <form id="formKuis" class="mt-3">
+            <div class="p-3 bg-light rounded-3 mb-3 border">
+              <p class="fw-bold mb-2">
+                1. Komponen yang berfungsi mempercikkan bunga api untuk membakar
+                bahan bakar adalah...
+              </p>
+              <div class="d-flex gap-4">
+                <div class="form-check">
+                  <input
+                    class="form-check-input"
+                    type="radio"
+                    name="q1"
+                    id="q1a"
+                    value="a"
+                  /><label class="form-check-label" for="q1a">Piston</label>
+                </div>
+                <div class="form-check">
+                  <input
+                    class="form-check-input"
+                    type="radio"
+                    name="q1"
+                    id="q1b"
+                    value="b"
+                  /><label class="form-check-label" for="q1b">Busi</label>
+                </div>
+                <div class="form-check">
+                  <input
+                    class="form-check-input"
+                    type="radio"
+                    name="q1"
+                    id="q1c"
+                    value="c"
+                  /><label class="form-check-label" for="q1c">Noken As</label>
+                </div>
+              </div>
+            </div>
+
+            <div class="p-3 bg-light rounded-3 mb-4 border">
+              <p class="fw-bold mb-2">
+                2. Pengecekan level oli mesin dilakukan menggunakan alat...
+              </p>
+              <div class="d-flex gap-4">
+                <div class="form-check">
+                  <input
+                    class="form-check-input"
+                    type="radio"
+                    name="q2"
+                    id="q2a"
+                    value="a"
+                  /><label class="form-check-label" for="q2a">Dipstick</label>
+                </div>
+                <div class="form-check">
+                  <input
+                    class="form-check-input"
+                    type="radio"
+                    name="q2"
+                    id="q2b"
+                    value="b"
+                  /><label class="form-check-label" for="q2b"
+                    >Jangka Sorong</label
+                  >
+                </div>
+                <div class="form-check">
+                  <input
+                    class="form-check-input"
+                    type="radio"
+                    name="q2"
+                    id="q2c"
+                    value="c"
+                  /><label class="form-check-label" for="q2c">Manometer</label>
+                </div>
+              </div>
+            </div>
+
+            <button
+              type="button"
+              class="btn btn-accent shadow-sm"
+              onclick="hitungSkor()"
+            >
+              <i class="bi bi-check2-circle me-1"></i> Periksa Jawaban
+            </button>
+          </form>
+
+          <div id="hasilKuis" class="mt-4 d-none"></div>
+        </div>
+      </section>
+
+      <!-- SECTION FORM -->
+      <section id="kontak" class="mb-5">
+        <div class="custom-card p-4 p-md-5">
+          <h2 class="section-title text-dark">Form Feedback & Pendaftaran</h2>
+          <form action="#" class="mt-3">
+            <div class="row g-3">
+              <div class="col-md-6">
+                <label for="nama" class="form-label fw-semibold"
+                  >Nama Lengkap</label
+                >
+                <input
+                  type="text"
+                  class="form-control rounded-3 py-2"
+                  id="nama"
+                  placeholder="Masukkan nama..."
+                  required
+                />
+              </div>
+              <div class="col-md-6">
+                <label for="email" class="form-label fw-semibold">Email</label>
+                <input
+                  type="email"
+                  class="form-control rounded-3 py-2"
+                  id="email"
+                  placeholder="contoh@email.com"
+                  required
+                />
+              </div>
+              <div class="col-12">
+                <label for="kategori" class="form-label fw-semibold"
+                  >Kategori Pengguna</label
+                >
+                <select class="form-select rounded-3 py-2" id="kategori">
+                  <option value="pemula">Pemula / Pelajar</option>
+                  <option value="hobi">Pecinta Otomotif</option>
+                  <option value="umum">Umum</option>
+                </select>
+              </div>
+              <div class="col-12">
+                <label for="pesan" class="form-label fw-semibold"
+                  >Pesan / Masukan</label
+                >
+                <textarea
+                  class="form-control rounded-3"
+                  id="pesan"
+                  rows="4"
+                  placeholder="Tuliskan saran Anda..."
+                ></textarea>
+              </div>
+              <div class="col-12">
+                <button type="submit" class="btn btn-dark px-4 py-2 rounded-3">
+                  <i class="bi bi-send me-1"></i> Kirim Feedback
+                </button>
+              </div>
+            </div>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <hr />
+
+    <!-- FOOTER -->
+    <footer
+      class="bg-dark text-white text-center py-4 mt-5 border-top border-secondary"
+    >
+      <div class="container">
+        <p class="mb-0 text-white-50">
+          &copy; 2026 EduAuto - Tugas UAS Pemrograman Web.
+        </p>
+      </div>
+    </footer>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+
+    <script src="script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,130 @@
+/* Import Google Fonts - Plus Jakarta Sans */
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+
+:root {
+    --primary-color: #0f172a;    /* Charcoal Navy Gelap */
+    --accent-color: #f59e0b;     /* Amber/Kuning Otomotif */
+    --accent-hover: #d97706;
+    --bg-light: #f8fafc;
+    --text-dark: #1e293b;
+    --card-shadow: 0 10px 30px -5px rgba(0, 0, 0, 0.05);
+    --card-hover-shadow: 0 20px 35px -10px rgba(0, 0, 0, 0.12);
+}
+
+body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    background-color: var(--bg-light);
+    color: var(--text-dark);
+}
+
+/* Custom Navbar */
+.navbar {
+    background-color: var(--primary-color) !important;
+    backdrop-filter: blur(10px);
+}
+
+.navbar-brand {
+    font-weight: 800;
+    letter-spacing: -0.5px;
+}
+
+.brand-accent {
+    color: var(--accent-color);
+}
+
+/* Modern Hero Section dengan Gradasi */
+.hero-section {
+    background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+    position: relative;
+    overflow: hidden;
+    padding: 80px 0;
+}
+
+.hero-section::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    right: -20%;
+    width: 600px;
+    height: 600px;
+    background: radial-gradient(circle, rgba(245, 158, 11, 0.15) 0%, rgba(255, 255, 255, 0) 70%);
+    border-radius: 50%;
+}
+
+/* Card Styling & Hover Animation */
+.custom-card {
+    border: 1px solid rgba(226, 232, 240, 0.8);
+    border-radius: 16px;
+    background: #ffffff;
+    box-shadow: var(--card-shadow);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.custom-card:hover {
+    transform: translateY(-6px);
+    box-shadow: var(--card-hover-shadow);
+    border-color: rgba(245, 158, 11, 0.3);
+}
+
+/* Section Title dengan Accent Bar */
+.section-title {
+    font-weight: 700;
+    position: relative;
+    padding-bottom: 12px;
+    margin-bottom: 24px;
+}
+
+.section-title::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 50px;
+    height: 4px;
+    background-color: var(--accent-color);
+    border-radius: 2px;
+}
+
+/* Custom Buttons */
+.btn-accent {
+    background-color: var(--accent-color);
+    color: #ffffff;
+    font-weight: 600;
+    border: none;
+    border-radius: 10px;
+    padding: 10px 24px;
+    transition: all 0.2s ease;
+}
+
+.btn-accent:hover {
+    background-color: var(--accent-hover);
+    color: #ffffff;
+    transform: translateY(-2px);
+}
+
+/* Badge Styling */
+.badge-custom {
+    padding: 6px 12px;
+    border-radius: 8px;
+    font-weight: 600;
+}
+
+/* Media Players Polish */
+audio {
+    border-radius: 30px;
+    filter: drop-shadow(0 2px 4px rgba(0,0,0,0.05));
+}
+
+iframe, img {
+    border-radius: 12px;
+}
+
+/* Custom Footer */
+footer {
+    background-color: var(--primary-color) !important;
+    font-size: 0.9rem;
+}
+
+footer p {
+    color: rgba(255, 255, 255, 0.7);
+}
